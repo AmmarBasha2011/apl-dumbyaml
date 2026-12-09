@@ -1,20 +1,20 @@
 {
-  "name": "dumbyaml",
-  "package": "dumbyaml",
-  "version": "1.0.0",
-  "title": "مكتبة dumbyaml — مكتبة dumbyaml للغة APL للغة APL",
-  "description": "مكتبة dumbyaml للغة APL. كلمات عربية للغة APL تلف حزمة dumbyaml.",
-  "entry": "dumbyaml_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "dumbyaml"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "dumbyaml"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-dumbyaml"
+ "name": "dumbyaml",
+ "package": "dumbyaml",
+ "version": "1.0.0",
+ "title": "مكتبة dumbyaml للغة APL",
+ "description": "مكتبة dumbyaml للغة APL. كلمات عربية للغة APL تلف حزمة dumbyaml.",
+ "entry": "dumbyaml_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "dumbyaml"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "dumbyaml"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-dumbyaml"
 }
